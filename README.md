@@ -83,17 +83,6 @@ My interests span across full-stack development, artificial intelligence, cloud 
 
 I enjoy building applications that combine creativity, engineering and practical problem-solving.
 
-Some areas I've explored include:
-
-| Area | Projects |
-|---|---|
-| 🤖 Artificial Intelligence | AI Image Generation and AI experiments |
-| 📈 Cryptocurrency | Crypto Bay – cryptocurrency analytics and portfolio tracking |
-| 🌐 Web Development | Renty, Gymate and other web applications |
-| 📊 Data Analytics | Business intelligence, data exploration and dashboards |
-| 🚀 APIs & Integrations | NASA Astronomy Picture of the Day React application |
-| ⚡ Productivity | David's TodoList application |
-
 **Explore my work:** [View all repositories →](https://github.com/victoryandfavour247?tab=repositories)
 
 ---
