@@ -103,10 +103,6 @@ Some areas I've explored include:
 <div align="center">
 
 <a href="https://github.com/victoryandfavour247">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=victoryandfavour247&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
-</a>
-
-<a href="https://github.com/victoryandfavour247">
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=victoryandfavour247&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </a>
 
