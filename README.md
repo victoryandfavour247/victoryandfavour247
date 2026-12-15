@@ -102,9 +102,7 @@ Some areas I've explored include:
 
 <div align="center">
 
-<a href="https://github.com/victoryandfavour247">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=victoryandfavour247&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</a>
+
 
 <br/><br/>
 
