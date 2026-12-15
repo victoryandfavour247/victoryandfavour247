@@ -141,7 +141,7 @@ Whether it's collaborating on projects, discussing innovative ideas, exploring o
 
 
 
-<img src="https://komarev.com/ghpvc/?username=victoryandfavour247&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge"/>
+
 
 </div>
 
