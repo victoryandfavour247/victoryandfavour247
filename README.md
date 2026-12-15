@@ -155,7 +155,7 @@ Whether it's collaborating on projects, discussing innovative ideas, exploring o
 
 **"Building, learning, experimenting and creating — one project at a time."**
 
-<br/>
+
 
 <img src="https://komarev.com/ghpvc/?username=victoryandfavour247&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge"/>
 
