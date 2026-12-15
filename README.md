@@ -23,8 +23,6 @@
 
 </div>
 
----
-
 ## 👨‍💻 About Me
 
 Hello! I'm **David Nii Armah**, a Software Engineer and Data Analyst passionate about technology, innovation and building solutions that solve real-world problems.
@@ -41,8 +39,6 @@ My interests span across full-stack development, artificial intelligence, cloud 
 - 🚀 Always experimenting, learning and building.
 
 **My philosophy:** Technology should not just be interesting; it should solve problems and create value.
-
----
 
 ## 🛠️ Technologies & Tools
 
@@ -83,31 +79,19 @@ My interests span across full-stack development, artificial intelligence, cloud 
 <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github,figma,vscode,idea,bash"/>
 </div>
 
----
-
 ## 🚀 Featured Projects
 
 I enjoy building applications that combine creativity, engineering and practical problem-solving.
 
 **Explore my work:** [View all repositories →](https://github.com/victoryandfavour247?tab=repositories)
 
----
-
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=victoryandfavour247&show_icons=true&theme=default&hide_border=true&title_color=1976D2&icon_color=1976D2&include_all_commits=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=victoryandfavour247&layout=compact&theme=default&hide_border=true&title_color=1976D2"/>
-
-<br/><br/>
-
 <img width="75%" src="https://streak-stats.demolab.com?user=victoryandfavour247&theme=default&hide_border=true&ring=1976D2&fire=1976D2&currStreakLabel=1976D2"/>
 
 </div>
-
----
 
 ## 🤝 Let's Connect
 
